@@ -1,0 +1,23 @@
+[project]
+name = "zx-django-cms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django-cors-headers>=4.9.0",
+    "mysqlclient>=2.2.8",
+    "pymysql>=1.1.2",
+]
+
+
+[[tool.uv.index]]
+url = "https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple"
+default = true
+
+[dependency-groups]
+dev = [
+    "django",
+    "django-debug-toolbar>=0.9.4",
+    "pip>=26.0.1",
+]
