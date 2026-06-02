@@ -93,7 +93,7 @@ class AdminService:
 
     @staticmethod
     def getOne(id: int = 0):
-        return None
+        return Admin.objects.filter(id=id).first()
 
     @staticmethod
     def add(where: Dict = None):
